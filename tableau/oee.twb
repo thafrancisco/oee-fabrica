@@ -1,0 +1,3762 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1110.1931                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='cac98675647057df649d1967b8b7983df110c345ab9b06788cf52535c85440a6' _.fcp.WorkbookFingerprinting.true...creator-author-id='cac98675647057df649d1967b8b7983df110c345ab9b06788cf52535c85440a6' _.fcp.WorkbookFingerprinting.true...creator-license-type='free' _.fcp.WorkbookFingerprinting.true...creator-machine-id='6ed10b9653eef3f1b7eba89711f39af9f45ab2f3e5d9e22a4bd6536cae90d7a4' _.fcp.WorkbookFingerprinting.true...license-type='free' _.fcp.WorkbookFingerprinting.true...machine-id='6ed10b9653eef3f1b7eba89711f39af9f45ab2f3e5d9e22a4bd6536cae90d7a4' source-build='2026.3.1 (20263.26.1110.1931)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <BasicButtonObject />
+    <BasicButtonObjectTextSupport />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <style>
+    <style-rule element='animation'>
+      <format attr='animation-on' value='ao-off' />
+    </style-rule>
+  </style>
+  <datasources>
+    <datasource caption='producao' inline='true' name='federated.producao' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='producao' name='textscan.producao'>
+            <connection class='textscan' directory='C:/Users/Thamires/Documents/Projetos/oee-portfolio/dados' filename='producao.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.producao' name='producao.csv' table='[producao#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='date' name='data' ordinal='0' />
+            <column datatype='string' name='mes' ordinal='1' />
+            <column datatype='string' name='destaque' ordinal='2' />
+            <column datatype='string' name='destaque_turno' ordinal='3' />
+            <column datatype='string' name='linha' ordinal='4' />
+            <column datatype='string' name='equipamento' ordinal='5' />
+            <column datatype='string' name='turno' ordinal='6' />
+            <column datatype='string' name='categoria' ordinal='7' />
+            <column datatype='real' name='horas_planejadas' ordinal='8' />
+            <column datatype='real' name='horas_operando' ordinal='9' />
+            <column datatype='real' name='capacidade' ordinal='10' />
+            <column datatype='integer' name='produzido' ordinal='11' />
+            <column datatype='integer' name='bom' ordinal='12' />
+            <column datatype='integer' name='refugo' ordinal='13' />
+            <column datatype='real' name='custo_refugo' ordinal='14' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[producao.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[data]</local-name>
+            <parent-name>[producao.csv]</parent-name>
+            <remote-alias>data</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>mes</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[mes]</local-name>
+            <parent-name>[producao.csv]</parent-name>
+            <remote-alias>mes</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>destaque</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[destaque]</local-name>
+            <parent-name>[producao.csv]</parent-name>
+            <remote-alias>destaque</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>destaque_turno</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[destaque_turno]</local-name>
+            <parent-name>[producao.csv]</parent-name>
+            <remote-alias>destaque_turno</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>linha</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[linha]</local-name>
+            <parent-name>[producao.csv]</parent-name>
+            <remote-alias>linha</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>equipamento</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[equipamento]</local-name>
+            <parent-name>[producao.csv]</parent-name>
+            <remote-alias>equipamento</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>turno</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[turno]</local-name>
+            <parent-name>[producao.csv]</parent-name>
+            <remote-alias>turno</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>categoria</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[categoria]</local-name>
+            <parent-name>[producao.csv]</parent-name>
+            <remote-alias>categoria</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>horas_planejadas</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[horas_planejadas]</local-name>
+            <parent-name>[producao.csv]</parent-name>
+            <remote-alias>horas_planejadas</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>horas_operando</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[horas_operando]</local-name>
+            <parent-name>[producao.csv]</parent-name>
+            <remote-alias>horas_operando</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>capacidade</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[capacidade]</local-name>
+            <parent-name>[producao.csv]</parent-name>
+            <remote-alias>capacidade</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>produzido</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[produzido]</local-name>
+            <parent-name>[producao.csv]</parent-name>
+            <remote-alias>produzido</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>bom</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[bom]</local-name>
+            <parent-name>[producao.csv]</parent-name>
+            <remote-alias>bom</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>refugo</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[refugo]</local-name>
+            <parent-name>[producao.csv]</parent-name>
+            <remote-alias>refugo</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>custo_refugo</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[custo_refugo]</local-name>
+            <parent-name>[producao.csv]</parent-name>
+            <remote-alias>custo_refugo</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Disponibilidade' datatype='real' default-format='p0.0%' name='[Disponibilidade]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([horas_operando]) / SUM([horas_planejadas])' />
+      </column>
+      <column caption='OEE' datatype='real' default-format='p0.0%' name='[OEE]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([horas_operando]) / SUM([horas_planejadas]) * SUM([produzido]) / SUM([capacidade]) * SUM([bom]) / SUM([produzido])' />
+      </column>
+      <column caption='Performance' datatype='real' default-format='p0.0%' name='[Performance]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([produzido]) / SUM([capacidade])' />
+      </column>
+      <column caption='Qualidade' datatype='real' default-format='p0.0%' name='[Qualidade]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([bom]) / SUM([produzido])' />
+      </column>
+      <column caption='Dados migrados' datatype='table' name='[__tableau_internal_object_id__].[Migrated Data]' role='measure' type='quantitative' />
+      <column datatype='string' name='[destaque]' role='dimension' type='nominal' />
+      <column datatype='string' name='[destaque_turno]' role='dimension' type='nominal' />
+      <column-instance column='[destaque]' derivation='None' name='[none:destaque:nk]' pivot='key' type='nominal' />
+      <column-instance column='[destaque_turno]' derivation='None' name='[none:destaque_turno:nk]' pivot='key' type='nominal' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:destaque:nk]' type='palette'>
+            <map to='#0f7c6c'>
+              <bucket>&quot;Demais&quot;</bucket>
+            </map>
+            <map to='#e8633a'>
+              <bucket>&quot;Gargalo&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:destaque_turno:nk]' type='palette'>
+            <map to='#0f7c6c'>
+              <bucket>&quot;Demais&quot;</bucket>
+            </map>
+            <map to='#e8633a'>
+              <bucket>&quot;Gargalo&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Brasil&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Dados migrados' id='Migrated Data'>
+            <properties context=''>
+              <relation connection='textscan.producao' name='producao.csv' table='[producao#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='date' name='data' ordinal='0' />
+                  <column datatype='string' name='mes' ordinal='1' />
+                  <column datatype='string' name='destaque' ordinal='2' />
+                  <column datatype='string' name='destaque_turno' ordinal='3' />
+                  <column datatype='string' name='linha' ordinal='4' />
+                  <column datatype='string' name='equipamento' ordinal='5' />
+                  <column datatype='string' name='turno' ordinal='6' />
+                  <column datatype='string' name='categoria' ordinal='7' />
+                  <column datatype='real' name='horas_planejadas' ordinal='8' />
+                  <column datatype='real' name='horas_operando' ordinal='9' />
+                  <column datatype='real' name='capacidade' ordinal='10' />
+                  <column datatype='integer' name='produzido' ordinal='11' />
+                  <column datatype='integer' name='bom' ordinal='12' />
+                  <column datatype='integer' name='refugo' ordinal='13' />
+                  <column datatype='real' name='custo_refugo' ordinal='14' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='paradas' inline='true' name='federated.paradas' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='paradas' name='textscan.paradas'>
+            <connection class='textscan' directory='C:/Users/Thamires/Documents/Projetos/oee-portfolio/dados' filename='paradas.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.paradas' name='paradas.csv' table='[paradas#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='date' name='data' ordinal='0' />
+            <column datatype='string' name='linha' ordinal='1' />
+            <column datatype='string' name='equipamento' ordinal='2' />
+            <column datatype='string' name='turno' ordinal='3' />
+            <column datatype='string' name='motivo' ordinal='4' />
+            <column datatype='string' name='tipo' ordinal='5' />
+            <column datatype='real' name='horas' ordinal='6' />
+            <column datatype='integer' name='ocorrencias' ordinal='7' />
+            <column datatype='string' name='destaque' ordinal='8' />
+            <column datatype='real' name='custo_parada' ordinal='9' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[paradas.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[data]</local-name>
+            <parent-name>[paradas.csv]</parent-name>
+            <remote-alias>data</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>linha</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[linha]</local-name>
+            <parent-name>[paradas.csv]</parent-name>
+            <remote-alias>linha</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>equipamento</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[equipamento]</local-name>
+            <parent-name>[paradas.csv]</parent-name>
+            <remote-alias>equipamento</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>turno</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[turno]</local-name>
+            <parent-name>[paradas.csv]</parent-name>
+            <remote-alias>turno</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>motivo</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[motivo]</local-name>
+            <parent-name>[paradas.csv]</parent-name>
+            <remote-alias>motivo</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>tipo</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[tipo]</local-name>
+            <parent-name>[paradas.csv]</parent-name>
+            <remote-alias>tipo</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>horas</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[horas]</local-name>
+            <parent-name>[paradas.csv]</parent-name>
+            <remote-alias>horas</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ocorrencias</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[ocorrencias]</local-name>
+            <parent-name>[paradas.csv]</parent-name>
+            <remote-alias>ocorrencias</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>destaque</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[destaque]</local-name>
+            <parent-name>[paradas.csv]</parent-name>
+            <remote-alias>destaque</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>custo_parada</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[custo_parada]</local-name>
+            <parent-name>[paradas.csv]</parent-name>
+            <remote-alias>custo_parada</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Dados migrados' datatype='table' name='[__tableau_internal_object_id__].[Migrated Data]' role='measure' type='quantitative' />
+      <column datatype='string' name='[destaque]' role='dimension' type='nominal' />
+      <column-instance column='[destaque]' derivation='None' name='[none:destaque:nk]' pivot='key' type='nominal' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:destaque:nk]' type='palette'>
+            <map to='#0f7c6c'>
+              <bucket>&quot;Demais&quot;</bucket>
+            </map>
+            <map to='#e8633a'>
+              <bucket>&quot;Gargalo&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Brasil&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Dados migrados' id='Migrated Data'>
+            <properties context=''>
+              <relation connection='textscan.paradas' name='paradas.csv' table='[paradas#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='date' name='data' ordinal='0' />
+                  <column datatype='string' name='linha' ordinal='1' />
+                  <column datatype='string' name='equipamento' ordinal='2' />
+                  <column datatype='string' name='turno' ordinal='3' />
+                  <column datatype='string' name='motivo' ordinal='4' />
+                  <column datatype='string' name='tipo' ordinal='5' />
+                  <column datatype='real' name='horas' ordinal='6' />
+                  <column datatype='integer' name='ocorrencias' ordinal='7' />
+                  <column datatype='string' name='destaque' ordinal='8' />
+                  <column datatype='real' name='custo_parada' ordinal='9' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='P1 Disponibilidade'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#5d6b70' fontsize='10'>DISPONIBILIDADE</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='producao' name='federated.producao' />
+          </datasources>
+          <datasource-dependencies datasource='federated.producao'>
+            <column caption='Disponibilidade' datatype='real' default-format='p0.0%' name='[Disponibilidade]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([horas_operando]) / SUM([horas_planejadas])' />
+            </column>
+            <column datatype='real' name='[horas_operando]' role='measure' type='quantitative' />
+            <column datatype='real' name='[horas_planejadas]' role='measure' type='quantitative' />
+            <column-instance column='[Disponibilidade]' derivation='User' name='[usr:Disponibilidade:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' value='center' />
+            <format attr='vertical-align' value='center' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-disallow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.producao].[usr:Disponibilidade:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontcolor='#17252a' fontsize='30'><![CDATA[<[federated.producao].[usr:Disponibilidade:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-color' value='#0f7c6c' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{E188DD75-56BD-478C-8085-51C81409CD19}' />
+    </worksheet>
+    <worksheet name='P1 OEE'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#ffffff' fontsize='10'>OEE</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='producao' name='federated.producao' />
+          </datasources>
+          <datasource-dependencies datasource='federated.producao'>
+            <column caption='OEE' datatype='real' default-format='p0.0%' name='[OEE]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([horas_operando]) / SUM([horas_planejadas]) * SUM([produzido]) / SUM([capacidade]) * SUM([bom]) / SUM([produzido])' />
+            </column>
+            <column datatype='integer' name='[bom]' role='measure' type='quantitative' />
+            <column datatype='real' name='[capacidade]' role='measure' type='quantitative' />
+            <column datatype='real' name='[horas_operando]' role='measure' type='quantitative' />
+            <column datatype='real' name='[horas_planejadas]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[produzido]' role='measure' type='quantitative' />
+            <column-instance column='[OEE]' derivation='User' name='[usr:OEE:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' value='center' />
+            <format attr='vertical-align' value='center' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#0f7c6c' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-disallow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.producao].[usr:OEE:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontcolor='#ffffff' fontsize='30'><![CDATA[<[federated.producao].[usr:OEE:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-color' value='#0f7c6c' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{0795A9FF-CB4F-4292-ACF8-35CE98600064}' />
+    </worksheet>
+    <worksheet name='P1 OEE por equipamento'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#17252a' fontsize='12'>OEE por equipamento</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='producao' name='federated.producao' />
+          </datasources>
+          <datasource-dependencies datasource='federated.producao'>
+            <column caption='OEE' datatype='real' default-format='p0.0%' name='[OEE]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([horas_operando]) / SUM([horas_planejadas]) * SUM([produzido]) / SUM([capacidade]) * SUM([bom]) / SUM([produzido])' />
+            </column>
+            <column datatype='integer' name='[bom]' role='measure' type='quantitative' />
+            <column datatype='real' name='[capacidade]' role='measure' type='quantitative' />
+            <column datatype='string' name='[destaque]' role='dimension' type='nominal' />
+            <column datatype='string' name='[equipamento]' role='dimension' type='nominal' />
+            <column datatype='real' name='[horas_operando]' role='measure' type='quantitative' />
+            <column datatype='real' name='[horas_planejadas]' role='measure' type='quantitative' />
+            <column-instance column='[destaque]' derivation='None' name='[none:destaque:nk]' pivot='key' type='nominal' />
+            <column-instance column='[equipamento]' derivation='None' name='[none:equipamento:nk]' pivot='key' type='nominal' />
+            <column datatype='integer' name='[produzido]' role='measure' type='quantitative' />
+            <column-instance column='[OEE]' derivation='User' name='[usr:OEE:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.producao].[none:equipamento:nk]' direction='DESC' using='[federated.producao].[usr:OEE:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.producao].[usr:OEE:qk]' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-disallow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.producao].[none:destaque:nk]' />
+              <text column='[federated.producao].[usr:OEE:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.producao].[none:equipamento:nk]</rows>
+        <cols>[federated.producao].[usr:OEE:qk]</cols>
+      </table>
+      <simple-id uuid='{7251A505-6F13-4ED7-8F82-2341D6BA7308}' />
+    </worksheet>
+    <worksheet name='P1 OEE por mês'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#17252a' fontsize='12'>OEE por mês</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='producao' name='federated.producao' />
+          </datasources>
+          <datasource-dependencies datasource='federated.producao'>
+            <column caption='OEE' datatype='real' default-format='p0.0%' name='[OEE]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([horas_operando]) / SUM([horas_planejadas]) * SUM([produzido]) / SUM([capacidade]) * SUM([bom]) / SUM([produzido])' />
+            </column>
+            <column datatype='integer' name='[bom]' role='measure' type='quantitative' />
+            <column datatype='real' name='[capacidade]' role='measure' type='quantitative' />
+            <column datatype='real' name='[horas_operando]' role='measure' type='quantitative' />
+            <column datatype='real' name='[horas_planejadas]' role='measure' type='quantitative' />
+            <column datatype='string' name='[mes]' role='dimension' type='nominal' />
+            <column-instance column='[mes]' derivation='None' name='[none:mes:nk]' pivot='key' type='nominal' />
+            <column datatype='integer' name='[produzido]' role='measure' type='quantitative' />
+            <column-instance column='[OEE]' derivation='User' name='[usr:OEE:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <manual-sort column='[federated.producao].[none:mes:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;Jan&quot;</bucket>
+              <bucket>&quot;Fev&quot;</bucket>
+              <bucket>&quot;Mar&quot;</bucket>
+              <bucket>&quot;Abr&quot;</bucket>
+              <bucket>&quot;Mai&quot;</bucket>
+              <bucket>&quot;Jun&quot;</bucket>
+              <bucket>&quot;Jul&quot;</bucket>
+              <bucket>&quot;Ago&quot;</bucket>
+              <bucket>&quot;Set&quot;</bucket>
+              <bucket>&quot;Out&quot;</bucket>
+              <bucket>&quot;Nov&quot;</bucket>
+              <bucket>&quot;Dez&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.producao].[usr:OEE:qk]' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-disallow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <text column='[federated.producao].[usr:OEE:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-color' value='#0f7c6c' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.producao].[usr:OEE:qk]</rows>
+        <cols>[federated.producao].[none:mes:nk]</cols>
+      </table>
+      <simple-id uuid='{A4F19AF7-3BA2-43FF-AE0A-574EFBE82319}' />
+    </worksheet>
+    <worksheet name='P1 OEE por turno'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#17252a' fontsize='12'>OEE por turno</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='producao' name='federated.producao' />
+          </datasources>
+          <datasource-dependencies datasource='federated.producao'>
+            <column caption='OEE' datatype='real' default-format='p0.0%' name='[OEE]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([horas_operando]) / SUM([horas_planejadas]) * SUM([produzido]) / SUM([capacidade]) * SUM([bom]) / SUM([produzido])' />
+            </column>
+            <column datatype='integer' name='[bom]' role='measure' type='quantitative' />
+            <column datatype='real' name='[capacidade]' role='measure' type='quantitative' />
+            <column datatype='real' name='[horas_operando]' role='measure' type='quantitative' />
+            <column datatype='real' name='[horas_planejadas]' role='measure' type='quantitative' />
+            <column-instance column='[turno]' derivation='None' name='[none:turno:nk]' pivot='key' type='nominal' />
+            <column datatype='integer' name='[produzido]' role='measure' type='quantitative' />
+            <column datatype='string' name='[turno]' role='dimension' type='nominal' />
+            <column-instance column='[OEE]' derivation='User' name='[usr:OEE:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.producao].[none:turno:nk]' direction='DESC' using='[federated.producao].[usr:OEE:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.producao].[usr:OEE:qk]' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-disallow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <text column='[federated.producao].[usr:OEE:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-color' value='#0f7c6c' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.producao].[none:turno:nk]</rows>
+        <cols>[federated.producao].[usr:OEE:qk]</cols>
+      </table>
+      <simple-id uuid='{2FDA29CD-9B94-4AC1-BB76-9E3D38998694}' />
+    </worksheet>
+    <worksheet name='P1 Performance'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#5d6b70' fontsize='10'>PERFORMANCE</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='producao' name='federated.producao' />
+          </datasources>
+          <datasource-dependencies datasource='federated.producao'>
+            <column caption='Performance' datatype='real' default-format='p0.0%' name='[Performance]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([produzido]) / SUM([capacidade])' />
+            </column>
+            <column datatype='real' name='[capacidade]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[produzido]' role='measure' type='quantitative' />
+            <column-instance column='[Performance]' derivation='User' name='[usr:Performance:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' value='center' />
+            <format attr='vertical-align' value='center' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-disallow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.producao].[usr:Performance:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontcolor='#17252a' fontsize='30'><![CDATA[<[federated.producao].[usr:Performance:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-color' value='#0f7c6c' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{2FAFB078-D297-4BA6-A9A9-C3DA4CBE7C38}' />
+    </worksheet>
+    <worksheet name='P1 Qualidade'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#5d6b70' fontsize='10'>QUALIDADE</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='producao' name='federated.producao' />
+          </datasources>
+          <datasource-dependencies datasource='federated.producao'>
+            <column caption='Qualidade' datatype='real' default-format='p0.0%' name='[Qualidade]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([bom]) / SUM([produzido])' />
+            </column>
+            <column datatype='integer' name='[bom]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[produzido]' role='measure' type='quantitative' />
+            <column-instance column='[Qualidade]' derivation='User' name='[usr:Qualidade:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' value='center' />
+            <format attr='vertical-align' value='center' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-disallow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.producao].[usr:Qualidade:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontcolor='#17252a' fontsize='30'><![CDATA[<[federated.producao].[usr:Qualidade:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-color' value='#0f7c6c' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{FA5C2CE3-0A18-4305-8C71-9BAF2EA9E994}' />
+    </worksheet>
+    <worksheet name='P2 Custo das paradas (R$)'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#ffffff' fontsize='10'>CUSTO DAS PARADAS (R$)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='paradas' name='federated.paradas' />
+          </datasources>
+          <datasource-dependencies datasource='federated.paradas'>
+            <column datatype='real' name='[custo_parada]' role='measure' type='quantitative' />
+            <column-instance column='[custo_parada]' derivation='Sum' name='[sum:custo_parada:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' value='center' />
+            <format attr='vertical-align' value='center' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#0f7c6c' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-disallow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.paradas].[sum:custo_parada:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontcolor='#ffffff' fontsize='30'><![CDATA[<[federated.paradas].[sum:custo_parada:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-color' value='#0f7c6c' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{6FE0D52D-70BA-4921-BDAB-CEE906771721}' />
+    </worksheet>
+    <worksheet name='P2 Custo por equipamento (R$)'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#17252a' fontsize='12'>Custo por equipamento (R$)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='paradas' name='federated.paradas' />
+          </datasources>
+          <datasource-dependencies datasource='federated.paradas'>
+            <column datatype='real' name='[custo_parada]' role='measure' type='quantitative' />
+            <column datatype='string' name='[destaque]' role='dimension' type='nominal' />
+            <column datatype='string' name='[equipamento]' role='dimension' type='nominal' />
+            <column-instance column='[destaque]' derivation='None' name='[none:destaque:nk]' pivot='key' type='nominal' />
+            <column-instance column='[equipamento]' derivation='None' name='[none:equipamento:nk]' pivot='key' type='nominal' />
+            <column-instance column='[custo_parada]' derivation='Sum' name='[sum:custo_parada:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.paradas].[none:equipamento:nk]' direction='DESC' using='[federated.paradas].[sum:custo_parada:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.paradas].[sum:custo_parada:qk]' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-disallow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.paradas].[none:destaque:nk]' />
+              <text column='[federated.paradas].[sum:custo_parada:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.paradas].[none:equipamento:nk]</rows>
+        <cols>[federated.paradas].[sum:custo_parada:qk]</cols>
+      </table>
+      <simple-id uuid='{AAE8542B-73B2-42AE-B92D-95494A013499}' />
+    </worksheet>
+    <worksheet name='P2 Horas paradas'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#5d6b70' fontsize='10'>HORAS PARADAS</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='paradas' name='federated.paradas' />
+          </datasources>
+          <datasource-dependencies datasource='federated.paradas'>
+            <column datatype='real' name='[horas]' role='measure' type='quantitative' />
+            <column-instance column='[horas]' derivation='Sum' name='[sum:horas:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' value='center' />
+            <format attr='vertical-align' value='center' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-disallow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.paradas].[sum:horas:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontcolor='#17252a' fontsize='30'><![CDATA[<[federated.paradas].[sum:horas:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-color' value='#0f7c6c' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{996D208A-6E09-4286-A29B-F33C89298F67}' />
+    </worksheet>
+    <worksheet name='P2 Horas paradas por motivo'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#17252a' fontsize='12'>Horas paradas por motivo</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='paradas' name='federated.paradas' />
+          </datasources>
+          <datasource-dependencies datasource='federated.paradas'>
+            <column datatype='real' name='[horas]' role='measure' type='quantitative' />
+            <column datatype='string' name='[motivo]' role='dimension' type='nominal' />
+            <column-instance column='[motivo]' derivation='None' name='[none:motivo:nk]' pivot='key' type='nominal' />
+            <column-instance column='[horas]' derivation='Sum' name='[sum:horas:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.paradas].[none:motivo:nk]' direction='DESC' using='[federated.paradas].[sum:horas:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.paradas].[sum:horas:qk]' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-disallow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <text column='[federated.paradas].[sum:horas:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-color' value='#0f7c6c' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.paradas].[none:motivo:nk]</rows>
+        <cols>[federated.paradas].[sum:horas:qk]</cols>
+      </table>
+      <simple-id uuid='{86A88B32-563D-4613-A787-BEC5343217FF}' />
+    </worksheet>
+    <worksheet name='P2 Horas paradas por turno'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#17252a' fontsize='12'>Horas paradas por turno</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='paradas' name='federated.paradas' />
+          </datasources>
+          <datasource-dependencies datasource='federated.paradas'>
+            <column datatype='real' name='[horas]' role='measure' type='quantitative' />
+            <column-instance column='[turno]' derivation='None' name='[none:turno:nk]' pivot='key' type='nominal' />
+            <column-instance column='[horas]' derivation='Sum' name='[sum:horas:qk]' pivot='key' type='quantitative' />
+            <column datatype='string' name='[turno]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.paradas].[none:turno:nk]' direction='DESC' using='[federated.paradas].[sum:horas:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.paradas].[sum:horas:qk]' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-disallow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <text column='[federated.paradas].[sum:horas:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-color' value='#0f7c6c' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.paradas].[none:turno:nk]</rows>
+        <cols>[federated.paradas].[sum:horas:qk]</cols>
+      </table>
+      <simple-id uuid='{215F4C6E-7FB8-40B2-B3F5-798DFE710E9A}' />
+    </worksheet>
+    <worksheet name='P2 Horas por tipo de parada'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#17252a' fontsize='12'>Horas por tipo de parada</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='paradas' name='federated.paradas' />
+          </datasources>
+          <datasource-dependencies datasource='federated.paradas'>
+            <column datatype='real' name='[horas]' role='measure' type='quantitative' />
+            <column-instance column='[tipo]' derivation='None' name='[none:tipo:nk]' pivot='key' type='nominal' />
+            <column-instance column='[horas]' derivation='Sum' name='[sum:horas:qk]' pivot='key' type='quantitative' />
+            <column datatype='string' name='[tipo]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.paradas].[none:tipo:nk]' direction='DESC' using='[federated.paradas].[sum:horas:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.paradas].[sum:horas:qk]' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-disallow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <text column='[federated.paradas].[sum:horas:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-color' value='#0f7c6c' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.paradas].[none:tipo:nk]</rows>
+        <cols>[federated.paradas].[sum:horas:qk]</cols>
+      </table>
+      <simple-id uuid='{74396DF8-6F76-4EAB-958C-39FCA7D6DD86}' />
+    </worksheet>
+    <worksheet name='P2 Número de paradas'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#5d6b70' fontsize='10'>NÚMERO DE PARADAS</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='paradas' name='federated.paradas' />
+          </datasources>
+          <datasource-dependencies datasource='federated.paradas'>
+            <column datatype='integer' name='[ocorrencias]' role='measure' type='quantitative' />
+            <column-instance column='[ocorrencias]' derivation='Sum' name='[sum:ocorrencias:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' value='center' />
+            <format attr='vertical-align' value='center' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-disallow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.paradas].[sum:ocorrencias:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontcolor='#17252a' fontsize='30'><![CDATA[<[federated.paradas].[sum:ocorrencias:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-color' value='#0f7c6c' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{65C075A3-5EC0-41B1-B30E-47ABD1ED72CD}' />
+    </worksheet>
+    <worksheet name='P3 Custo de refugo por categoria (R$)'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#17252a' fontsize='12'>Custo de refugo por categoria (R$)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='producao' name='federated.producao' />
+          </datasources>
+          <datasource-dependencies datasource='federated.producao'>
+            <column datatype='string' name='[categoria]' role='dimension' type='nominal' />
+            <column datatype='real' name='[custo_refugo]' role='measure' type='quantitative' />
+            <column-instance column='[categoria]' derivation='None' name='[none:categoria:nk]' pivot='key' type='nominal' />
+            <column-instance column='[custo_refugo]' derivation='Sum' name='[sum:custo_refugo:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.producao].[none:categoria:nk]' direction='DESC' using='[federated.producao].[sum:custo_refugo:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.producao].[sum:custo_refugo:qk]' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-disallow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <text column='[federated.producao].[sum:custo_refugo:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-color' value='#0f7c6c' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.producao].[none:categoria:nk]</rows>
+        <cols>[federated.producao].[sum:custo_refugo:qk]</cols>
+      </table>
+      <simple-id uuid='{A6702219-7CC9-44F4-A13E-DCD5FD532706}' />
+    </worksheet>
+    <worksheet name='P3 Custo do refugo (R$)'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#ffffff' fontsize='10'>CUSTO DO REFUGO (R$)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='producao' name='federated.producao' />
+          </datasources>
+          <datasource-dependencies datasource='federated.producao'>
+            <column datatype='real' name='[custo_refugo]' role='measure' type='quantitative' />
+            <column-instance column='[custo_refugo]' derivation='Sum' name='[sum:custo_refugo:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' value='center' />
+            <format attr='vertical-align' value='center' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#0f7c6c' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-disallow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.producao].[sum:custo_refugo:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontcolor='#ffffff' fontsize='30'><![CDATA[<[federated.producao].[sum:custo_refugo:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-color' value='#0f7c6c' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{5994C427-7BB1-40EC-93FF-4487AB42994F}' />
+    </worksheet>
+    <worksheet name='P3 Qualidade'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#5d6b70' fontsize='10'>QUALIDADE</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='producao' name='federated.producao' />
+          </datasources>
+          <datasource-dependencies datasource='federated.producao'>
+            <column caption='Qualidade' datatype='real' default-format='p0.0%' name='[Qualidade]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([bom]) / SUM([produzido])' />
+            </column>
+            <column datatype='integer' name='[bom]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[produzido]' role='measure' type='quantitative' />
+            <column-instance column='[Qualidade]' derivation='User' name='[usr:Qualidade:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' value='center' />
+            <format attr='vertical-align' value='center' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-disallow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.producao].[usr:Qualidade:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontcolor='#17252a' fontsize='30'><![CDATA[<[federated.producao].[usr:Qualidade:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-color' value='#0f7c6c' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{9A6AC9F6-B1F5-4CE1-84EB-B761A407DE8D}' />
+    </worksheet>
+    <worksheet name='P3 Qualidade por turno'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#17252a' fontsize='12'>Qualidade por turno</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='producao' name='federated.producao' />
+          </datasources>
+          <datasource-dependencies datasource='federated.producao'>
+            <column caption='Qualidade' datatype='real' default-format='p0.0%' name='[Qualidade]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([bom]) / SUM([produzido])' />
+            </column>
+            <column datatype='integer' name='[bom]' role='measure' type='quantitative' />
+            <column datatype='string' name='[destaque_turno]' role='dimension' type='nominal' />
+            <column-instance column='[destaque_turno]' derivation='None' name='[none:destaque_turno:nk]' pivot='key' type='nominal' />
+            <column-instance column='[turno]' derivation='None' name='[none:turno:nk]' pivot='key' type='nominal' />
+            <column datatype='integer' name='[produzido]' role='measure' type='quantitative' />
+            <column datatype='string' name='[turno]' role='dimension' type='nominal' />
+            <column-instance column='[Qualidade]' derivation='User' name='[usr:Qualidade:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.producao].[none:turno:nk]' direction='DESC' using='[federated.producao].[usr:Qualidade:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.producao].[usr:Qualidade:qk]' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-disallow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.producao].[none:destaque_turno:nk]' />
+              <text column='[federated.producao].[usr:Qualidade:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.producao].[none:turno:nk]</rows>
+        <cols>[federated.producao].[usr:Qualidade:qk]</cols>
+      </table>
+      <simple-id uuid='{CFB06F00-9827-4FB5-B4DE-9920665DF915}' />
+    </worksheet>
+    <worksheet name='P3 Refugo por equipamento'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#17252a' fontsize='12'>Refugo por equipamento</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='producao' name='federated.producao' />
+          </datasources>
+          <datasource-dependencies datasource='federated.producao'>
+            <column datatype='string' name='[equipamento]' role='dimension' type='nominal' />
+            <column-instance column='[equipamento]' derivation='None' name='[none:equipamento:nk]' pivot='key' type='nominal' />
+            <column datatype='integer' name='[refugo]' role='measure' type='quantitative' />
+            <column-instance column='[refugo]' derivation='Sum' name='[sum:refugo:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.producao].[none:equipamento:nk]' direction='DESC' using='[federated.producao].[sum:refugo:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.producao].[sum:refugo:qk]' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-disallow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <text column='[federated.producao].[sum:refugo:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-color' value='#0f7c6c' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.producao].[none:equipamento:nk]</rows>
+        <cols>[federated.producao].[sum:refugo:qk]</cols>
+      </table>
+      <simple-id uuid='{9998E281-85CD-4621-887C-F92A77501552}' />
+    </worksheet>
+    <worksheet name='P3 Refugo por mês'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#17252a' fontsize='12'>Refugo por mês</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='producao' name='federated.producao' />
+          </datasources>
+          <datasource-dependencies datasource='federated.producao'>
+            <column datatype='string' name='[mes]' role='dimension' type='nominal' />
+            <column-instance column='[mes]' derivation='None' name='[none:mes:nk]' pivot='key' type='nominal' />
+            <column datatype='integer' name='[refugo]' role='measure' type='quantitative' />
+            <column-instance column='[refugo]' derivation='Sum' name='[sum:refugo:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <manual-sort column='[federated.producao].[none:mes:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;Jan&quot;</bucket>
+              <bucket>&quot;Fev&quot;</bucket>
+              <bucket>&quot;Mar&quot;</bucket>
+              <bucket>&quot;Abr&quot;</bucket>
+              <bucket>&quot;Mai&quot;</bucket>
+              <bucket>&quot;Jun&quot;</bucket>
+              <bucket>&quot;Jul&quot;</bucket>
+              <bucket>&quot;Ago&quot;</bucket>
+              <bucket>&quot;Set&quot;</bucket>
+              <bucket>&quot;Out&quot;</bucket>
+              <bucket>&quot;Nov&quot;</bucket>
+              <bucket>&quot;Dez&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.producao].[sum:refugo:qk]' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-disallow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <text column='[federated.producao].[sum:refugo:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-color' value='#0f7c6c' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.producao].[sum:refugo:qk]</rows>
+        <cols>[federated.producao].[none:mes:nk]</cols>
+      </table>
+      <simple-id uuid='{6D76BC52-B3C3-4E34-8371-A0E78CAAC040}' />
+    </worksheet>
+    <worksheet name='P3 Unidades refugadas'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#5d6b70' fontsize='10'>UNIDADES REFUGADAS</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='producao' name='federated.producao' />
+          </datasources>
+          <datasource-dependencies datasource='federated.producao'>
+            <column datatype='integer' name='[refugo]' role='measure' type='quantitative' />
+            <column-instance column='[refugo]' derivation='Sum' name='[sum:refugo:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' value='center' />
+            <format attr='vertical-align' value='center' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-disallow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.producao].[sum:refugo:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontcolor='#17252a' fontsize='30'><![CDATA[<[federated.producao].[sum:refugo:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-color' value='#0f7c6c' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{9144D152-7E86-4795-9716-04D7BB4F7C87}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard name='Perdas por Parada'>
+      <style>
+        <style-rule element='table'>
+          <format attr='background-color' value='#f3f5f4' />
+        </style-rule>
+      </style>
+      <size maxheight='720' maxwidth='1366' minheight='720' minwidth='1366' />
+      <zones>
+        <zone h='100000' id='1' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='100000' id='2' type-v2='text' w='14727' x='0' y='0'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='0' />
+              <format attr='background-color' value='#102a33' />
+            </zone-style>
+          </zone>
+          <zone h='5834' id='3' type-v2='text' w='13549' x='589' y='1944'>
+            <formatted-text>
+              <run bold='true' fontcolor='#ffffff' fontsize='18'>Fábrica 360</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#102a33' />
+            </zone-style>
+          </zone>
+          <zone h='4722' id='4' type-v2='text' w='13549' x='589' y='7778'>
+            <formatted-text>
+              <run bold='false' fontcolor='#9fc5c0' fontsize='10'>Eficiência industrial</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#102a33' />
+            </zone-style>
+          </zone>
+          <zone h='6111' id='5' type-v2='dashboard-object' w='12666' x='1031' y='16111'>
+            <button action='tabdoc:goto-sheet window-id=&quot;{9474A4F0-5FDF-4A40-9DDB-E90829A6A314}&quot;' button-type='text'>
+              <button-visual-state>
+                <caption>Visão Geral</caption>
+                <button-caption-font-style fontcolor='#ffffff' fontsize='11' />
+                <format attr='background-color' value='#102a33' />
+              </button-visual-state>
+            </button>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='2' />
+              <format attr='background-color' value='#102a33' />
+            </zone-style>
+          </zone>
+          <zone h='6111' id='6' type-v2='dashboard-object' w='12666' x='1031' y='23333'>
+            <button action='tabdoc:goto-sheet window-id=&quot;{9ED69AC3-32C0-4079-99D5-8FFB5F53E11D}&quot;' button-type='text'>
+              <button-visual-state>
+                <caption>Paradas</caption>
+                <button-caption-font-style bold='true' fontcolor='#ffffff' fontsize='11' />
+                <format attr='background-color' value='#0f7c6c' />
+              </button-visual-state>
+            </button>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='2' />
+              <format attr='background-color' value='#0f7c6c' />
+            </zone-style>
+          </zone>
+          <zone h='6111' id='7' type-v2='dashboard-object' w='12666' x='1031' y='30556'>
+            <button action='tabdoc:goto-sheet window-id=&quot;{5C318A75-1655-4771-B7F6-38E7BF3229A6}&quot;' button-type='text'>
+              <button-visual-state>
+                <caption>Qualidade</caption>
+                <button-caption-font-style fontcolor='#ffffff' fontsize='11' />
+                <format attr='background-color' value='#102a33' />
+              </button-visual-state>
+            </button>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='2' />
+              <format attr='background-color' value='#102a33' />
+            </zone-style>
+          </zone>
+          <zone h='10278' id='8' type-v2='text' w='13549' x='589' y='77778'>
+            <formatted-text>
+              <run bold='false' fontcolor='#ffffff' fontsize='10'>OEE = Disponibilidade × Performance × Qualidade</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#102a33' />
+            </zone-style>
+          </zone>
+          <zone h='7778' id='9' type-v2='text' w='13549' x='589' y='90556'>
+            <formatted-text>
+              <run bold='false' fontcolor='#9fc5c0' fontsize='9'>Dados simulados, jan a nov de 2026</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#102a33' />
+            </zone-style>
+          </zone>
+          <zone h='5556' id='10' type-v2='text' w='84682' x='15316' y='833'>
+            <formatted-text>
+              <run bold='true' fontcolor='#17252a' fontsize='18'>Perdas por Parada</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#f3f5f4' />
+            </zone-style>
+          </zone>
+          <zone h='4722' id='11' type-v2='text' w='84682' x='15316' y='6389'>
+            <formatted-text>
+              <run bold='true' fontcolor='#e8633a' fontsize='11'>▲ Principal causa de parada: setup e troca de produto, com 29,6% das horas paradas.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#f3f5f4' />
+            </zone-style>
+          </zone>
+          <zone h='14722' id='12' name='P2 Custo das paradas (R$)' w='28227' x='15316' y='11667'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#0f7c6c' />
+            </zone-style>
+          </zone>
+          <zone h='14722' id='13' name='P2 Horas paradas' w='28227' x='43543' y='11667'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#ffffff' />
+            </zone-style>
+          </zone>
+          <zone h='14722' id='14' name='P2 Número de paradas' w='28227' x='71771' y='11667'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#ffffff' />
+            </zone-style>
+          </zone>
+          <zone h='36111' id='15' name='P2 Horas paradas por motivo' w='42342' x='15316' y='26944'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#ffffff' />
+            </zone-style>
+          </zone>
+          <zone h='36111' id='16' name='P2 Custo por equipamento (R$)' w='42342' x='57658' y='26944'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#ffffff' />
+            </zone-style>
+          </zone>
+          <zone h='36111' id='17' name='P2 Horas por tipo de parada' w='42342' x='15316' y='63056'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#ffffff' />
+            </zone-style>
+          </zone>
+          <zone h='36111' id='18' name='P2 Horas paradas por turno' w='42342' x='57658' y='63056'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#ffffff' />
+            </zone-style>
+          </zone>
+        </zone>
+      </zones>
+      <simple-id uuid='{2E633457-3D80-4320-8F89-85E07591BB5D}' />
+    </dashboard>
+    <dashboard name='Qualidade e Refugo'>
+      <style>
+        <style-rule element='table'>
+          <format attr='background-color' value='#f3f5f4' />
+        </style-rule>
+      </style>
+      <size maxheight='720' maxwidth='1366' minheight='720' minwidth='1366' />
+      <zones>
+        <zone h='100000' id='1' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='100000' id='2' type-v2='text' w='14727' x='0' y='0'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='0' />
+              <format attr='background-color' value='#102a33' />
+            </zone-style>
+          </zone>
+          <zone h='5834' id='3' type-v2='text' w='13549' x='589' y='1944'>
+            <formatted-text>
+              <run bold='true' fontcolor='#ffffff' fontsize='18'>Fábrica 360</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#102a33' />
+            </zone-style>
+          </zone>
+          <zone h='4722' id='4' type-v2='text' w='13549' x='589' y='7778'>
+            <formatted-text>
+              <run bold='false' fontcolor='#9fc5c0' fontsize='10'>Eficiência industrial</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#102a33' />
+            </zone-style>
+          </zone>
+          <zone h='6111' id='5' type-v2='dashboard-object' w='12666' x='1031' y='16111'>
+            <button action='tabdoc:goto-sheet window-id=&quot;{9474A4F0-5FDF-4A40-9DDB-E90829A6A314}&quot;' button-type='text'>
+              <button-visual-state>
+                <caption>Visão Geral</caption>
+                <button-caption-font-style fontcolor='#ffffff' fontsize='11' />
+                <format attr='background-color' value='#102a33' />
+              </button-visual-state>
+            </button>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='2' />
+              <format attr='background-color' value='#102a33' />
+            </zone-style>
+          </zone>
+          <zone h='6111' id='6' type-v2='dashboard-object' w='12666' x='1031' y='23333'>
+            <button action='tabdoc:goto-sheet window-id=&quot;{9ED69AC3-32C0-4079-99D5-8FFB5F53E11D}&quot;' button-type='text'>
+              <button-visual-state>
+                <caption>Paradas</caption>
+                <button-caption-font-style fontcolor='#ffffff' fontsize='11' />
+                <format attr='background-color' value='#102a33' />
+              </button-visual-state>
+            </button>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='2' />
+              <format attr='background-color' value='#102a33' />
+            </zone-style>
+          </zone>
+          <zone h='6111' id='7' type-v2='dashboard-object' w='12666' x='1031' y='30556'>
+            <button action='tabdoc:goto-sheet window-id=&quot;{5C318A75-1655-4771-B7F6-38E7BF3229A6}&quot;' button-type='text'>
+              <button-visual-state>
+                <caption>Qualidade</caption>
+                <button-caption-font-style bold='true' fontcolor='#ffffff' fontsize='11' />
+                <format attr='background-color' value='#0f7c6c' />
+              </button-visual-state>
+            </button>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='2' />
+              <format attr='background-color' value='#0f7c6c' />
+            </zone-style>
+          </zone>
+          <zone h='10278' id='8' type-v2='text' w='13549' x='589' y='77778'>
+            <formatted-text>
+              <run bold='false' fontcolor='#ffffff' fontsize='10'>OEE = Disponibilidade × Performance × Qualidade</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#102a33' />
+            </zone-style>
+          </zone>
+          <zone h='7778' id='9' type-v2='text' w='13549' x='589' y='90556'>
+            <formatted-text>
+              <run bold='false' fontcolor='#9fc5c0' fontsize='9'>Dados simulados, jan a nov de 2026</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#102a33' />
+            </zone-style>
+          </zone>
+          <zone h='5556' id='10' type-v2='text' w='84682' x='15316' y='833'>
+            <formatted-text>
+              <run bold='true' fontcolor='#17252a' fontsize='18'>Qualidade e Refugo</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#f3f5f4' />
+            </zone-style>
+          </zone>
+          <zone h='4722' id='11' type-v2='text' w='84682' x='15316' y='6389'>
+            <formatted-text>
+              <run bold='true' fontcolor='#e8633a' fontsize='11'>▲ O 3º turno tem a menor qualidade: 98,0%.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#f3f5f4' />
+            </zone-style>
+          </zone>
+          <zone h='14722' id='12' name='P3 Custo do refugo (R$)' w='28227' x='15316' y='11667'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#0f7c6c' />
+            </zone-style>
+          </zone>
+          <zone h='14722' id='13' name='P3 Unidades refugadas' w='28227' x='43543' y='11667'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#ffffff' />
+            </zone-style>
+          </zone>
+          <zone h='14722' id='14' name='P3 Qualidade' w='28227' x='71771' y='11667'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#ffffff' />
+            </zone-style>
+          </zone>
+          <zone h='36111' id='15' name='P3 Custo de refugo por categoria (R$)' w='42342' x='15316' y='26944'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#ffffff' />
+            </zone-style>
+          </zone>
+          <zone h='36111' id='16' name='P3 Qualidade por turno' w='42342' x='57658' y='26944'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#ffffff' />
+            </zone-style>
+          </zone>
+          <zone h='36111' id='17' name='P3 Refugo por equipamento' w='42342' x='15316' y='63056'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#ffffff' />
+            </zone-style>
+          </zone>
+          <zone h='36111' id='18' name='P3 Refugo por mês' w='42342' x='57658' y='63056'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#ffffff' />
+            </zone-style>
+          </zone>
+        </zone>
+      </zones>
+      <simple-id uuid='{62EB6EB8-53E1-4D2F-9360-8987A0D48A49}' />
+    </dashboard>
+    <dashboard name='Visão Geral do OEE'>
+      <style>
+        <style-rule element='table'>
+          <format attr='background-color' value='#f3f5f4' />
+        </style-rule>
+      </style>
+      <size maxheight='720' maxwidth='1366' minheight='720' minwidth='1366' />
+      <zones>
+        <zone h='100000' id='1' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='100000' id='2' type-v2='text' w='14727' x='0' y='0'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='0' />
+              <format attr='background-color' value='#102a33' />
+            </zone-style>
+          </zone>
+          <zone h='5834' id='3' type-v2='text' w='13549' x='589' y='1944'>
+            <formatted-text>
+              <run bold='true' fontcolor='#ffffff' fontsize='18'>Fábrica 360</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#102a33' />
+            </zone-style>
+          </zone>
+          <zone h='4722' id='4' type-v2='text' w='13549' x='589' y='7778'>
+            <formatted-text>
+              <run bold='false' fontcolor='#9fc5c0' fontsize='10'>Eficiência industrial</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#102a33' />
+            </zone-style>
+          </zone>
+          <zone h='6111' id='5' type-v2='dashboard-object' w='12666' x='1031' y='16111'>
+            <button action='tabdoc:goto-sheet window-id=&quot;{9474A4F0-5FDF-4A40-9DDB-E90829A6A314}&quot;' button-type='text'>
+              <button-visual-state>
+                <caption>Visão Geral</caption>
+                <button-caption-font-style bold='true' fontcolor='#ffffff' fontsize='11' />
+                <format attr='background-color' value='#0f7c6c' />
+              </button-visual-state>
+            </button>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='2' />
+              <format attr='background-color' value='#0f7c6c' />
+            </zone-style>
+          </zone>
+          <zone h='6111' id='6' type-v2='dashboard-object' w='12666' x='1031' y='23333'>
+            <button action='tabdoc:goto-sheet window-id=&quot;{9ED69AC3-32C0-4079-99D5-8FFB5F53E11D}&quot;' button-type='text'>
+              <button-visual-state>
+                <caption>Paradas</caption>
+                <button-caption-font-style fontcolor='#ffffff' fontsize='11' />
+                <format attr='background-color' value='#102a33' />
+              </button-visual-state>
+            </button>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='2' />
+              <format attr='background-color' value='#102a33' />
+            </zone-style>
+          </zone>
+          <zone h='6111' id='7' type-v2='dashboard-object' w='12666' x='1031' y='30556'>
+            <button action='tabdoc:goto-sheet window-id=&quot;{5C318A75-1655-4771-B7F6-38E7BF3229A6}&quot;' button-type='text'>
+              <button-visual-state>
+                <caption>Qualidade</caption>
+                <button-caption-font-style fontcolor='#ffffff' fontsize='11' />
+                <format attr='background-color' value='#102a33' />
+              </button-visual-state>
+            </button>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='2' />
+              <format attr='background-color' value='#102a33' />
+            </zone-style>
+          </zone>
+          <zone h='10278' id='8' type-v2='text' w='13549' x='589' y='77778'>
+            <formatted-text>
+              <run bold='false' fontcolor='#ffffff' fontsize='10'>OEE = Disponibilidade × Performance × Qualidade</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#102a33' />
+            </zone-style>
+          </zone>
+          <zone h='7778' id='9' type-v2='text' w='13549' x='589' y='90556'>
+            <formatted-text>
+              <run bold='false' fontcolor='#9fc5c0' fontsize='9'>Dados simulados, jan a nov de 2026</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#102a33' />
+            </zone-style>
+          </zone>
+          <zone h='5556' id='10' type-v2='text' w='84684' x='15316' y='833'>
+            <formatted-text>
+              <run bold='true' fontcolor='#17252a' fontsize='18'>Visão Geral do OEE</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#f3f5f4' />
+            </zone-style>
+          </zone>
+          <zone h='4722' id='11' type-v2='text' w='84684' x='15316' y='6389'>
+            <formatted-text>
+              <run bold='true' fontcolor='#e8633a' fontsize='11'>▲ Gargalo nas envasadoras: OEE de 82,8% contra 86,2% nos demais equipamentos.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#f3f5f4' />
+            </zone-style>
+          </zone>
+          <zone h='14722' id='12' name='P1 OEE' w='21171' x='15316' y='11667'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#0f7c6c' />
+            </zone-style>
+          </zone>
+          <zone h='14722' id='13' name='P1 Disponibilidade' w='21171' x='36487' y='11667'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#ffffff' />
+            </zone-style>
+          </zone>
+          <zone h='14722' id='14' name='P1 Performance' w='21170' x='57658' y='11667'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#ffffff' />
+            </zone-style>
+          </zone>
+          <zone h='14722' id='15' name='P1 Qualidade' w='21172' x='78828' y='11667'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#ffffff' />
+            </zone-style>
+          </zone>
+          <zone h='34722' id='16' name='P1 OEE por mês' w='84684' x='15316' y='26944'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#ffffff' />
+            </zone-style>
+          </zone>
+          <zone h='36944' id='17' name='P1 OEE por equipamento' w='51546' x='15316' y='62222'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#ffffff' />
+            </zone-style>
+          </zone>
+          <zone h='36944' id='18' name='P1 OEE por turno' w='33138' x='66862' y='62222'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='5' />
+              <format attr='background-color' value='#ffffff' />
+            </zone-style>
+          </zone>
+        </zone>
+      </zones>
+      <simple-id uuid='{C461AAEF-8809-42C2-91DA-B8E6F5B50B6B}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='51'>
+    <window class='dashboard' name='Visão Geral do OEE'>
+      <viewpoints>
+        <viewpoint name='P1 Disponibilidade'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='P1 OEE'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='P1 OEE por equipamento'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='P1 OEE por mês'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='P1 OEE por turno'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='P1 Performance'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='P1 Qualidade'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='6' />
+      <simple-id uuid='{9474A4F0-5FDF-4A40-9DDB-E90829A6A314}' />
+    </window>
+    <window class='dashboard' name='Perdas por Parada'>
+      <viewpoints>
+        <viewpoint name='P2 Custo das paradas (R$)'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='P2 Custo por equipamento (R$)'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='P2 Horas paradas'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='P2 Horas paradas por motivo'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='P2 Horas paradas por turno'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='P2 Horas por tipo de parada'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='P2 Número de paradas'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='7' />
+      <simple-id uuid='{9ED69AC3-32C0-4079-99D5-8FFB5F53E11D}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Qualidade e Refugo'>
+      <viewpoints>
+        <viewpoint name='P3 Custo de refugo por categoria (R$)'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='P3 Custo do refugo (R$)'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='P3 Qualidade'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='P3 Qualidade por turno'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='P3 Refugo por equipamento'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='P3 Refugo por mês'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='P3 Unidades refugadas'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='5' />
+      <simple-id uuid='{5C318A75-1655-4771-B7F6-38E7BF3229A6}' />
+    </window>
+    <window class='worksheet' name='P1 OEE'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{B8520ACD-97D4-48AA-AB5F-53F8576DC509}' />
+    </window>
+    <window class='worksheet' name='P1 Disponibilidade'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{F66D9457-2629-468F-85F8-729B5187BE4E}' />
+    </window>
+    <window class='worksheet' name='P1 Performance'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{4F6C5411-6681-4993-8192-C9D3D06C8F1E}' />
+    </window>
+    <window class='worksheet' name='P1 Qualidade'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{BA197E9B-DC99-4EAE-8ECB-24546E7BFFB2}' />
+    </window>
+    <window class='worksheet' name='P1 OEE por mês'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{771A3BCA-9DD6-461E-A8D2-D7BB5697BF67}' />
+    </window>
+    <window class='worksheet' name='P1 OEE por equipamento'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{C1B42FE1-3D8E-4D77-860D-67A61CBB94B9}' />
+    </window>
+    <window class='worksheet' name='P1 OEE por turno'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{453DF4D2-5C49-48EE-AF12-36B11DDDF455}' />
+    </window>
+    <window class='worksheet' name='P2 Custo das paradas (R$)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{7E7B43CD-45AA-4A00-B9B6-B69F246FCBFA}' />
+    </window>
+    <window class='worksheet' name='P2 Horas paradas'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{3A6C83FB-7F2D-4494-9B54-C5A6A8A8B324}' />
+    </window>
+    <window class='worksheet' name='P2 Número de paradas'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{194963E0-7E1F-4472-92CE-43167F9C74B1}' />
+    </window>
+    <window class='worksheet' name='P2 Horas paradas por motivo'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{FC29018C-D26B-469F-BFFC-78067394918D}' />
+    </window>
+    <window class='worksheet' name='P2 Custo por equipamento (R$)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{945CC285-D28A-4B9F-A754-14C4BA0C3AE4}' />
+    </window>
+    <window class='worksheet' name='P2 Horas por tipo de parada'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{1B7F22A1-C8A3-40C0-8066-952AA5EA57AE}' />
+    </window>
+    <window class='worksheet' name='P2 Horas paradas por turno'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{45F469FD-333C-4E89-9322-D9EC1679E5BE}' />
+    </window>
+    <window class='worksheet' name='P3 Custo do refugo (R$)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{AD61FE15-1E73-480B-8D3F-02E8FF42FB58}' />
+    </window>
+    <window class='worksheet' name='P3 Unidades refugadas'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{BDA3B887-D14A-40BC-95A5-2045832DF899}' />
+    </window>
+    <window class='worksheet' name='P3 Qualidade'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{948C019D-3077-46E2-A4FF-C03BBCD7CD31}' />
+    </window>
+    <window class='worksheet' name='P3 Custo de refugo por categoria (R$)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{E6067555-6971-4C4A-961F-CF06DE4A4314}' />
+    </window>
+    <window class='worksheet' name='P3 Qualidade por turno'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{82B36B7C-5319-46AF-8A42-5D318E07A456}' />
+    </window>
+    <window class='worksheet' name='P3 Refugo por equipamento'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{ACE3916D-56BA-410F-8F5C-78EBE71364BF}' />
+    </window>
+    <window class='worksheet' name='P3 Refugo por mês'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{7DC4139E-1A07-495C-8C99-CD6CF84E356F}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Perdas por Parada' width='192'>
+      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
+      2qlE5s2togAAAABJRU5ErkJggg==
+    </thumbnail>
+    <thumbnail height='192' name='Qualidade e Refugo' width='192'>
+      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
+      SUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='192' name='Visão Geral do OEE' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>
